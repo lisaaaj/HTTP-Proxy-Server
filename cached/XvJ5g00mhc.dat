@@ -1,0 +1,13 @@
+HTTP/1.1 200 OK
+Date: Mon, 09 Feb 2026 01:07:18 GMT
+Content-Type: text/html
+Connection: close
+CF-RAY: 9caf7818cb0e1e27-MSP
+Last-Modified: Wed, 04 Feb 2026 05:22:19 GMT
+Allow: GET, HEAD
+Accept-Ranges: bytes
+Age: 5578
+cf-cache-status: HIT
+Server: cloudflare
+
+<!doctype html><html lang="en"><head><title>Example Domain</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>body{background:#eee;width:60vw;margin:15vh auto;font-family:system-ui,sans-serif}h1{font-size:1.5em}div{opacity:0.8}a:link,a:visited{color:#348}</style><body><div><h1>Example Domain</h1><p>This domain is for use in documentation examples without needing permission. Avoid use in operations.<p><a href="https://iana.org/domains/example">Learn more</a></div></body></html>
